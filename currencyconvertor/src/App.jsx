@@ -66,10 +66,10 @@ function App() {
               <InputBox 
               label="From"
               amount={amount}
-              onAmountChange={setAmount}
+              onAmountChange={(amount)=>setAmount(amount)}
               selectedCurrency={from}
               currencyOptions={currencies}
-              onCurrencyChange={setFrom}>
+              onCurrencyChange={(currency)=>setFrom(currency)}>
               </InputBox>
               
             </div>
@@ -82,10 +82,10 @@ function App() {
               <InputBox
               label="To"
               amount={convertedAmount}
-              onAmountChange={setConvertedAmount}
+              onAmountChange={(amount)=>setConvertedAmount(amount)}
               selectedCurrency={to}
               currencyOptions={currencies}
-              onCurrencyChange={setTo}
+              onCurrencyChange={(currency)=>setTo(currency)}
               amountDisabled>
               </InputBox>
 
