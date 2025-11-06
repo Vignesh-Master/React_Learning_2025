@@ -13,7 +13,7 @@ function useCurrencyInfo(currency,to) {
         .then((res)=>res.json())
         .then((res)=> {
           setData(res[currency])
-setTimeout(() => setLoading(false), 500);
+setTimeout(() => setLoading(false), 900);
         })
         
 },[currency,to]);

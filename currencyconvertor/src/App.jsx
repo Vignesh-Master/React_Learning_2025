@@ -1,7 +1,7 @@
 import { useState } from "react";
 import useCurrencyInfo from "./hooks/UseCurrencyInfo"
 import InputBox from "./components/InputBox";
-import BarLoader   from "react-spinners/BarLoader";
+import PacmanLoader    from "react-spinners/PacmanLoader";
 
 
 
@@ -35,10 +35,10 @@ function App() {
   if(loading){
     return(
       <div className="flex justify-center items-center h-screen bg-gray-100">
-      <BarLoader  
+      <PacmanLoader   
         color="#1d4ed8"   // blue color
         loading={loading}
-        size={100}        // spinner size
+        size={50}        // spinner size
         aria-label="Loading Spinner"
         data-testid="loader"
       />
