@@ -82,7 +82,7 @@ function App() {
               <InputBox
               label="To"
               amount={convertedAmount}
-              onAmountChange={(amount)=>setConvertedAmount(amount)}
+              onAmountChange={setConvertedAmount}
               selectedCurrency={to}
               currencyOptions={currencies}
               onCurrencyChange={(currency)=>setTo(currency)}
